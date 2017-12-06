@@ -25,6 +25,11 @@ When investigating the error logs, the following was being reported :
 
 The issue in this case was item 3. 
 
+# ADDITIONAL RELATED INFO ::
+
+* Intel Processor Identification Utility (available as a download from intel) provides definitive information about Virtualization. 
+* Hyper-V Manager program
+
 # REFERENCE PAGES ::
 
 https://superuser.com/questions/858259/hyper-v-reports-that-the-hypervisor-is-not-running-how-to-start-the-hypervisor
