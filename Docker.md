@@ -28,3 +28,5 @@ The issue in this case was item 3.
 # REFERENCE PAGES ::
 
 https://superuser.com/questions/858259/hyper-v-reports-that-the-hypervisor-is-not-running-how-to-start-the-hypervisor
+
+https://docs.docker.com/docker-for-windows/troubleshoot/#hyper-v
