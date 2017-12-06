@@ -1,3 +1,10 @@
+# PROBLEM :: 
+Docker not starting
+
+# FIX :: 
+Run `bcdedit /set hypervisorlaunchtype auto` from the command line as administrator. 
+
+# MORE INFO ::
 Error log files can be found in C:\Users\Admin\AppData\Local\Docker\log.txt
 
 When investigating the error logs, the following was being reported : 
@@ -15,3 +22,9 @@ When investigating the error logs, the following was being reported :
 > 2) Verify that hardware-assisted virtualization and hardware-assisted data execution protection are enabled in the BIOS of the physical computer.  (If you edit the BIOS to enable either setting, you must turn off the power to the physical computer and then turn it back on.  Resetting the physical computer is not sufficient.)
 >
 > 3) If you have made changes to the Boot Configuration Data store, review these changes to ensure that the hypervisor is configured to launch automatically.
+
+The issue in this case was item 3. 
+
+# REFERENCE PAGES ::
+
+https://superuser.com/questions/858259/hyper-v-reports-that-the-hypervisor-is-not-running-how-to-start-the-hypervisor
