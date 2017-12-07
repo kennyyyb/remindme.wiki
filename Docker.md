@@ -1,10 +1,9 @@
-# PROBLEM :: 
-Docker not starting
+# PROBLEM :: Docker not starting
 
-# FIX :: 
+## FIX :: 
 Run `bcdedit /set hypervisorlaunchtype auto` from the command line as administrator. 
 
-# MORE INFO ::
+## MORE INFO ::
 Error log files can be found in C:\Users\Admin\AppData\Local\Docker\log.txt
 
 When investigating the error logs, the following was being reported : 
@@ -25,13 +24,23 @@ When investigating the error logs, the following was being reported :
 
 The issue in this case was item 3. 
 
-# ADDITIONAL RELATED INFO ::
+## ADDITIONAL RELATED INFO ::
 
 * Intel Processor Identification Utility (available as a download from intel) provides definitive information about Virtualization. 
 * Hyper-V Manager program
 
-# REFERENCE PAGES ::
+## REFERENCE PAGES ::
 
 https://superuser.com/questions/858259/hyper-v-reports-that-the-hypervisor-is-not-running-how-to-start-the-hypervisor
 
 https://docs.docker.com/docker-for-windows/troubleshoot/#hyper-v
+
+
+***
+# PROBLEM :: `docker-compose up` gives IOError
+
+`docker-compose up` gives a `IOError: [Errno 0] Error` when pulling elasticsearch and cerebro images. 
+
+## REFERENCE PAGES ::
+
+https://github.com/docker/compose/issues/5019
