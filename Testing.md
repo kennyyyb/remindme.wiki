@@ -1,3 +1,23 @@
+# Throw if constructor is malformed 
+
+```typescript
+	it('should throw if constructor malformed', () => {
+		assert.throws(() => {
+			instance = new RebuildHandler(void 0, indexCustomerHandler, indexProductHandler);
+		}, /<wampStream> required/);
+
+		assert.throws(() => {
+			instance = new RebuildHandler(wampStream, void 0, indexProductHandler);
+		}, /<indexCustomerHandler> required/);
+
+		assert.throws(() => {
+			instance = new RebuildHandler(wampStream, indexCustomerHandler, void 0);
+		}, /<indexProductHandler> required/);
+	});
+```
+
+# Change the timeout for tests
+
 The timeout for tests can be changed using `timeout()` as follows : 
 
 ```typescript
